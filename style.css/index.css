@@ -1,0 +1,105 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.display-flex, .Brain {
+    display: flex;
+
+}
+.bg-light{
+    max-width: 1920px;
+    height: 92px;
+    background-color: rgba(65, 37, 103, 1);
+}
+.navbar {
+    justify-content: space-between;
+    align-items: center;
+   
+    color: white;
+    
+    
+}
+.nav-item {
+    list-style: none;
+    
+    color: white;
+}
+.nav-link {
+    text-decoration: none;
+}
+.btn-primary {
+    background: linear-gradient(47.64deg, rgba(247, 233, 63, 1) 16.531%,rgba(251, 9, 180, 1) 49.819%,rgba(145, 0, 248, 1) 81.648%);
+    color: white;
+    padding: 15px 20px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+}
+
+
+ /* nav{
+    background-color: rgba(26, 11, 46, 1);
+    color: white;
+    width: 1920px;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    padding-right: 300px;
+    padding-left: 300px;
+}
+ul{
+    display: flex;
+    gap: 30px;
+}
+ul>li{
+    list-style: none;
+}
+
+.btn{
+    color: lightcoral; */
+
+
+main {
+    background-image: url(/assets/hero-bg.png);   
+    max-width: 1920px;
+    height: 760px;
+    color: white;
+
+}
+.banner {
+    width: 1600px;
+    height: 557px;
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+
+}
+.text {
+    text-align: center;
+}
+
+
+
+.number {
+    justify-content: space-around;
+    display: flex;
+    
+
+}
+.Brain {
+    background: rgba(26, 11, 46, 1);
+    width: 1920px;
+    height: 647px;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 100px;
+    padding: 50px 200px 120px 200px;
+
+}
